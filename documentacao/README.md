@@ -16,9 +16,9 @@ Sistema web institucional desenvolvido para **criar, aprovar, aplicar e analisar
 
 ---
 
-## Pasta `evidencias/`
+## Pasta `documentacao/`
 
-A pasta **`evidencias/`** centraliza os materiais de encerramento, apresentação e comprovação técnica do Projeto Integrador:
+A pasta **`documentacao/`** centraliza os materiais de encerramento, apresentação e comprovação técnica do Projeto Integrador:
 
 | Arquivo | Descrição |
 | :--- | :--- |
