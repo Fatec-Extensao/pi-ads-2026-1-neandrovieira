@@ -1,6 +1,6 @@
 # 📚 Desenvolvimento Web
 
-🔗 **Acesse o web-site online:** [https://aquamarine-strudel-b32d04.netlify.app/main](https://aquamarine-strudel-b32d04.netlify.app/main)
+🔗 **Acesse o web-site online:** [https://gestao-pesquisas-neandro.onrender.com](https://gestao-pesquisas-neandro.onrender.com/)
 
 ## Registro Acadêmico — 2026/2
 
