@@ -1,5 +1,7 @@
 # 📚 Desenvolvimento Web
 
+🔗 **Acesse o web-site online:** [https://aquamarine-strudel-b32d04.netlify.app/main](https://aquamarine-strudel-b32d04.netlify.app/main)
+
 ## Registro Acadêmico — 2026/2
 
 **Aluno:** Neandro Bueno Vieira  
